@@ -86,19 +86,6 @@ Currently, I'm exploring applied AI, LLMs, RAG and AI agents, with a focus on in
 
 ## GitHub activity
 
-<details>
-  <summary>View GitHub statistics</summary>
-  <br />
-  <p align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VS-Heshiki&amp;theme=discord_old_blurple" alt="GitHub profile details" width="98%" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=VS-Heshiki&amp;theme=discord_old_blurple" alt="Languages by commit" width="48%" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=VS-Heshiki&amp;theme=discord_old_blurple" alt="GitHub statistics" width="48%" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=VS-Heshiki&amp;theme=discord_old_blurple&amp;utcOffset=-3" alt="Commit activity" width="48%" />
-  </p>
-</details>
-
-<!-- Uncomment after the Generate contribution snake workflow succeeds.
 <p align="center">
   <img src="https://raw.githubusercontent.com/VS-Heshiki/VS-Heshiki/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
 </p>
--->

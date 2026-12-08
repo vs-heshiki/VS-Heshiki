@@ -83,9 +83,3 @@ Currently, I'm exploring applied AI, LLMs, RAG and AI agents, with a focus on in
 ![LangChain](assets/badges/langchain.svg)
 ![RAG](assets/badges/rag.svg)
 ![AI Agents](assets/badges/ai-agents.svg)
-
-## GitHub activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/VS-Heshiki/VS-Heshiki/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
-</p>
